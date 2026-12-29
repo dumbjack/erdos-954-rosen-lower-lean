@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos954.erdos_954.variants.lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false,
+  "definition_names": [
+    "Erdos954.pairCount",
+    "Erdos954.rosenAux",
+    "Erdos954.rosen",
+    "Erdos954.solutionCount"
+  ]
+}

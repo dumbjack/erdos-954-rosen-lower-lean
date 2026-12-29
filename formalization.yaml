@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: 'Erdős Problem 954: Lower Bound for Rosen''s Sequence Solution Count'
+  description: Formalizes the lower bound x <= solutionCount x for Rosen's sequence
+    (Erdős 1977) in Lean 4.
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11B34
+  - 11B75
+sources:
+- title: 'TODO: Verified primary paper title'
+  authors:
+  - 'TODO: Verified Author'
+  location: 'TODO: Verified journal / volume / year / DOI'
+  type: paper
+  relationship: formalizes
+  note: 'TODO: Concise summary of the formalized theorem.'
+- title: google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/954.lean)
+  location: https://github.com/google-deepmind/formal-conjectures/blob/33c6437a25dacc7d4afd14e57c161ad1a862b030/FormalConjectures/ErdosProblems/954.lean
+  type: other
+  relationship: adapts
+  note: 'Source of target statement(s): Erdos954.erdos_954.variants.lower.'
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/33c6437a25dacc7d4afd14e57c161ad1a862b030/FormalConjectures/ErdosProblems/954.lean
+  relationship: adapts
+  note: Adapted Erdos954.erdos_954.variants.lower from upstream commit 33c6437a25dacc7d4afd14e57c161ad1a862b030.
+status:
+  scope: Lean 4 formalization by Gemini Neon of Erdos954.erdos_954.variants.lower
+    from google-deepmind/formal-conjectures (0 sorry in Solution.lean; Challenge.lean
+    intentionally retains the sorry placeholder for comparator statement verification).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+build:
+  lean_toolchain: leanprover/lean4:v4.36.0
+  mathlib_rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  command: lake build Challenge Solution
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Lean 4 proof development
+    tool_setup: Lean 4, Mathlib and Lake
+  notes: Hong Haomiao (@dumbjack) directed the project, established the research selection
+    criteria and maintains the repository. Gemini Neon generated and refined the Lean
+    formalization. The proof was mechanically checked using Lean 4 and Mathlib. No
+    independent human review of the mathematical proof is claimed.
+review:
+  status: agent-reviewed
+  notes: Mechanically checked via Lake build, standalone lean -o re-compilation, axiom
+    checks, and two-way upstream/pp.all alignment checks. No independent human review
+    of the mathematical proof is claimed.
+alignment:
+  namespace: Erdos954
+  statements:
+  - name: erdos_954.variants.lower
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/954.lean at
+      commit 33c6437a25dacc7d4afd14e57c161ad1a862b030.
